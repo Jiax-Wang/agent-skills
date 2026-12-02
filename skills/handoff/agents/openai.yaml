@@ -1,0 +1,5 @@
+interface:
+  display_name: "Handoff"
+  short_description: "Hand over fixes, experiments, and features"
+policy:
+  allow_implicit_invocation: true

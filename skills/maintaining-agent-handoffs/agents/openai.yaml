@@ -1,0 +1,4 @@
+interface:
+  display_name: "维护 Agent 交接文档"
+  short_description: "按模型产品线和研发方向维护可并行的交接文档。"
+  default_prompt: "使用 $maintaining-agent-handoffs 接续当前项目：先读共享索引和相关方向，进展变化后更新对应交接与索引，并在会话中解释执行内容、结果、取舍和下一步。"
