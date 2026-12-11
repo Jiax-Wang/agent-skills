@@ -1,0 +1,4 @@
+interface:
+  display_name: "对抗性完成审查"
+  short_description: "技术文档、重要交付或纠错迭代时，引入独立新视角复核"
+  default_prompt: "Use $adversarial-completion-review to review this technical document, code change, experiment, analysis, error-correction iteration, or other consequential deliverable from fresh independent perspectives."

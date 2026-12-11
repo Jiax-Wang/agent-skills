@@ -1,0 +1,4 @@
+interface:
+  display_name: "算法深度诊断与迭代"
+  short_description: "深入定位算法共性原因，合理选择方案，仅修改必要代码并验证收益"
+  default_prompt: "使用 $algorithm-deep-diagnosis，深入理解实际算法并定位共性原因，合理选择解决方案，以必要的最小代码改动完整实现，验证并报告收益与代价。"

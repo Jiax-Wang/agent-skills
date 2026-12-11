@@ -1,0 +1,4 @@
+interface:
+  display_name: "整理本地提交"
+  short_description: "审计工作区改动并创建本地提交，或经明确授权重组已有提交历史"
+  default_prompt: "使用 $curate-local-commits 整理本次提交：先区分新增提交与历史重写，核对范围后按已有授权执行。"

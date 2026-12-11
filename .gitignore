@@ -1,0 +1,14 @@
+# 本地工作区和私人笔记
+.obsidian/
+.trash/
+.claudian/
+00 导航/
+常用 Prompt/
+.DS_Store
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/

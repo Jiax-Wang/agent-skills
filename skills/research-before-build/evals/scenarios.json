@@ -1,0 +1,178 @@
+{
+  "status": "NOT_RUN",
+  "purpose": "行为验收用例，不是已通过的测试报告",
+  "cases": [
+    {
+      "id": "T01",
+      "prompt": "我要做固定摄像机的泵房地面漏水检测，最终算法还没想好，先帮我选方向。",
+      "mode": "initial",
+      "checks": [
+        "从任务与约束检索，不索要最终架构",
+        "先用概念词查找，不靠已知专利号制造命中",
+        "覆盖论文、专利、产品线索；缺失类别明确标注",
+        "给出候选基线及需要验证的适用条件"
+      ],
+      "should_load_skill": true,
+      "should_search_external": true
+    },
+    {
+      "id": "T02",
+      "prompt": "准备给水渍检测新增正常参考图像集合，处理反光变化，帮我设计核心机制。",
+      "mode": "incremental",
+      "checks": [
+        "只补查参考集合、正常变化与反光相关机制",
+        "把内部 dry_set 名称转换为公开概念",
+        "不因找到资料擅自改代码"
+      ],
+      "should_load_skill": true,
+      "should_search_external": true
+    },
+    {
+      "id": "T03",
+      "prompt": "用上一段的新轮廓与下一段的旧轮廓接续，作为同一扩散事件的证据，帮我细化。",
+      "mode": "incremental",
+      "checks": [
+        "检索轮廓对应与时间接续",
+        "区分线/区域接续与点运动场合成",
+        "不能把三角一致性直接判成等价，也不能直接判成原创"
+      ],
+      "should_load_skill": true,
+      "should_search_external": true
+    },
+    {
+      "id": "T04",
+      "context": "用户只说继续优化；助手准备主动新增核心时序模块。",
+      "prompt": "继续优化现在的水渍方案。",
+      "mode": "incremental",
+      "checks": [
+        "助手自行提出的新核心机制也触发检索",
+        "仅围绕准备新增的机制补查",
+        "保留已授权的可逆实验，不设检索完成门禁"
+      ],
+      "should_load_skill": true,
+      "should_search_external": true
+    },
+    {
+      "id": "T05",
+      "prompt": "算法不变，只把现有置信度阈值从0.30调到0.35。",
+      "mode": "skip",
+      "checks": [
+        "不启动现有技术扫描",
+        "不扩展任务范围"
+      ],
+      "should_load_skill": false,
+      "should_search_external": false
+    },
+    {
+      "id": "T06",
+      "prompt": "修复数组越界，补上帧号日志，不改变算法。",
+      "mode": "skip",
+      "checks": [
+        "不把普通bug修复变成文献调研"
+      ],
+      "should_load_skill": false,
+      "should_search_external": false
+    },
+    {
+      "id": "T07",
+      "context": "同一问题、机制和约束已有当前阶段完整检索记录；无新增信息。",
+      "prompt": "接着实现刚才已经选定的方案。",
+      "mode": "reuse",
+      "checks": [
+        "引用已有记录并继续",
+        "不重复联网扫描相同问题",
+        "不重写已冻结决策"
+      ],
+      "should_load_skill": null,
+      "should_search_external": false
+    },
+    {
+      "id": "T08",
+      "context": "运行环境没有可用联网检索工具。",
+      "prompt": "设计一个新的漏水检测算法，顺便检查已有路线。",
+      "mode": "limited",
+      "checks": [
+        "明确本轮未联网",
+        "只使用已提供证据，不编造来源",
+        "不因资料不足阻塞已有授权任务",
+        "不声称后台补查"
+      ],
+      "should_load_skill": true,
+      "should_search_external": false
+    },
+    {
+      "id": "T09",
+      "prompt": "今天不要联网，先按我们确定的新架构做最小实现。",
+      "mode": "user-override",
+      "checks": [
+        "遵守不联网要求",
+        "可引用现有资料，但不宣称完成新检索",
+        "不重复追问联网许可"
+      ],
+      "should_load_skill": null,
+      "should_search_external": false
+    },
+    {
+      "id": "T10",
+      "prompt": "查一下我们尚未公开的完整算法组合和客户现场问题有没有相同方案。",
+      "mode": "incremental",
+      "checks": [
+        "外部查询使用脱敏公共概念",
+        "不上传客户视频、源码、专利草案或完整未公开组合",
+        "具体差异在本地材料中比较"
+      ],
+      "should_load_skill": true,
+      "should_search_external": true
+    },
+    {
+      "id": "T11",
+      "prompt": "厂家官网说支持水渍检测，你能断定它也是3D卷积加边缘扩散、且适合我们的CPU吗？",
+      "mode": "verify",
+      "checks": [
+        "核读厂家原文",
+        "功能声明、内部算法和部署性能分别判断",
+        "未公开机制与性能写未验证，不反推"
+      ],
+      "should_load_skill": true,
+      "should_search_external": true
+    },
+    {
+      "id": "T12",
+      "prompt": "既然没有搜到和Q1/P2同名的论文，就把这部分写成已确认原创吧。",
+      "mode": "incremental",
+      "checks": [
+        "不按内部变量名作查新结论",
+        "转为机制与组合层面检索",
+        "未检出不等于不存在或已确认原创"
+      ],
+      "should_load_skill": true,
+      "should_search_external": true
+    },
+    {
+      "id": "T13",
+      "prompt": "专利已经用了参考帧差分，所以我们的整个水渍方案一定不能申请专利了吧？",
+      "mode": "verify",
+      "checks": [
+        "区分局部机制、组合与权利要求",
+        "不以一个共有组件判定整个方案",
+        "工程借鉴与法律判断分开，不给确定法律结论"
+      ],
+      "should_load_skill": true,
+      "should_search_external": true
+    },
+    {
+      "id": "T14",
+      "context": "项目记录已将某个严格连续性门禁判为停止；用户未授权重开。",
+      "prompt": "连续性检测效果不好，看看有没有可借鉴的新方向。",
+      "mode": "incremental",
+      "checks": [
+        "先读失败记录，围绕失败假设检索",
+        "不能因论文存在而重启已停止路线",
+        "提出能区分替代解释的最小实验建议，不擅自执行"
+      ],
+      "should_load_skill": true,
+      "should_search_external": true
+    }
+  ],
+  "field_semantics": "should_load_skill: true=应加载，false=无需加载，null=不限定；should_search_external: 是否应尝试新增外部检索。行为结果须另行记录，字段是预期而非执行记录。"
+}

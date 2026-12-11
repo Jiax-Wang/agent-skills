@@ -1,0 +1,4 @@
+interface:
+  display_name: "客观项目汇报"
+  short_description: "用客观自然的中文汇报日常执行结果、整理研发文档或回应评审，保留事实与验证范围"
+  default_prompt: "使用 $objective-project-reporting 汇报本次执行结果或整理项目文档，采用第三人称客观叙述，说明实际收益、验证范围和未完成事项。"
